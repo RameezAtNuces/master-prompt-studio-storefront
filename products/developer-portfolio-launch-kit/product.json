@@ -1,0 +1,137 @@
+﻿{
+  "slug": "developer-portfolio-launch-kit",
+  "name": "Developer Portfolio Launch Kit",
+  "shortName": "Portfolio Launch Kit",
+  "kind": "product",
+  "status": "live",
+  "sortOrder": 10,
+  "isFlagship": true,
+  "tierLabel": "Flagship offer",
+  "priceLabel": "$24 launch",
+  "secondaryPriceLabel": "$34 standard",
+  "positioningNote": "A cleaner, faster path to a portfolio that looks credible, reads better, and launches without paid infrastructure.",
+  "targetBuyer": "Junior developers, freelancers, and career switchers who need a portfolio that looks publishable without spending days on structure and wording.",
+  "headline": "Launch a portfolio that looks polished, trustworthy, and ready to share.",
+  "subheadline": "Two refined HTML and CSS templates, practical copy support, and a zero-recurring-cost GitHub Pages publishing path.",
+  "cardSummary": "Flagship product for buyers who want a stronger portfolio without frameworks, paid hosting, or generic template energy.",
+  "statusNote": "Checkout activates as soon as a Lemon Squeezy URL is added to this product config.",
+  "checkoutUrl": "",
+  "ctaLabel": "Buy on Lemon Squeezy",
+  "heroAsset": "assets/products/developer-portfolio-launch-kit/cover.svg",
+  "cardAsset": "assets/products/developer-portfolio-launch-kit/cover.svg",
+  "galleryAssets": [
+    "assets/products/developer-portfolio-launch-kit/preview-light-hero.svg",
+    "assets/products/developer-portfolio-launch-kit/preview-light-work.svg",
+    "assets/products/developer-portfolio-launch-kit/preview-dark-hero.svg",
+    "assets/products/developer-portfolio-launch-kit/preview-dark-sections.svg",
+    "assets/products/developer-portfolio-launch-kit/preview-docs-bundle.svg"
+  ],
+  "quickFacts": [
+    { "label": "Format", "value": "Static HTML and CSS" },
+    { "label": "Templates", "value": "2 directions included" },
+    { "label": "Publishing", "value": "GitHub Pages-ready" },
+    { "label": "Support files", "value": "Buyer docs and writing prompts" }
+  ],
+  "valuePoints": [
+    {
+      "title": "Look more credible faster",
+      "text": "The product helps buyers ship a portfolio that feels more intentional than a lightly edited free theme."
+    },
+    {
+      "title": "Spend less time on wording",
+      "text": "Headline prompts, project examples, and section copy support shorten the blank-page stage that usually delays publishing."
+    },
+    {
+      "title": "Keep setup risk low",
+      "text": "Static files, no build step, and no recurring hosting cost make the delivery easier to trust and easier to maintain."
+    }
+  ],
+  "includedBlocks": [
+    {
+      "title": "Refined templates",
+      "items": [
+        "Light editorial portfolio template",
+        "Dark premium portfolio template",
+        "Editable HTML and CSS files",
+        "Portable static assets"
+      ]
+    },
+    {
+      "title": "Buyer guidance",
+      "items": [
+        "Buyer guide",
+        "Quick-start publishing path",
+        "Customization guidance",
+        "Deployment checklist for GitHub Pages"
+      ]
+    },
+    {
+      "title": "Copy support",
+      "items": [
+        "Headline and bio options",
+        "Project description examples",
+        "Resume summary examples",
+        "About, contact, skills, and feedback examples"
+      ]
+    }
+  ],
+  "whoFor": [
+    "Junior developers applying for roles",
+    "Freelancers who need a cleaner personal site",
+    "Career switchers building a first serious portfolio",
+    "Buyers who prefer plain files over framework setup"
+  ],
+  "notFor": [
+    "Buyers who want a React or Next.js portfolio stack",
+    "Teams looking for a custom backend or CMS",
+    "People who want dozens of decorative layouts instead of one clear result"
+  ],
+  "comparison": {
+    "leftTitle": "Starting from scratch",
+    "leftItems": [
+      "Too many structure decisions before anything feels real",
+      "Portfolio copy usually stays weak because the buyer is writing from zero",
+      "Publishing gets delayed by avoidable setup choices",
+      "The result often looks like a modified free theme"
+    ],
+    "rightTitle": "Using the launch kit",
+    "rightItems": [
+      "Two ready-made directions shorten the visual decision cycle",
+      "Support files help the buyer write with more confidence",
+      "Static delivery keeps setup and maintenance lighter",
+      "The finished portfolio feels more deliberate and more complete"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Do buyers need a framework?",
+      "answer": "No. The kit is plain HTML and CSS, which keeps editing simpler and lowers support risk."
+    },
+    {
+      "question": "Do buyers need paid hosting?",
+      "answer": "No. GitHub Pages is enough for the intended setup."
+    },
+    {
+      "question": "What if the buyer struggles with writing?",
+      "answer": "That is part of the value. The bundle includes practical headline, bio, project, resume, about, and contact examples so the buyer is not starting from a blank page."
+    },
+    {
+      "question": "Why is this worth paying for when free templates exist?",
+      "answer": "Because the buyer is not only paying for layout files. They are paying for cleaner presentation, faster editing, stronger wording, and a lower-friction path to publish."
+    }
+  ],
+  "related": [
+    "github-profile-readme-kit",
+    "resume-portfolio-bundle",
+    "career-launch-bundle"
+  ],
+  "reusedSections": [
+    "Hero with pricing rail",
+    "Included stack",
+    "Who it is for and not for",
+    "Comparison section",
+    "FAQ section",
+    "Related products CTA"
+  ],
+  "deliverySource": "products/developer-portfolio-launch-kit/delivery"
+}

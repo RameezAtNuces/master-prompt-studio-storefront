@@ -1,0 +1,53 @@
+﻿{
+  "slug": "github-profile-readme-kit",
+  "name": "GitHub Profile and README Kit",
+  "shortName": "GitHub Profile and README Kit",
+  "kind": "product",
+  "status": "planned",
+  "sortOrder": 15,
+  "isFlagship": false,
+  "tierLabel": "Entry offer",
+  "priceLabel": "$12 planned",
+  "secondaryPriceLabel": "Low-friction add-on for job seekers and freelancers",
+  "positioningNote": "A compact entry product for buyers who want their GitHub profile and profile README to look cleaner, more intentional, and more useful.",
+  "targetBuyer": "Developers who need a better GitHub first impression before or alongside a full portfolio launch.",
+  "headline": "Turn a neglected GitHub profile into a cleaner signal of professionalism.",
+  "subheadline": "Planned entry offer focused on profile structure, README polish, and a faster path to a stronger public developer presence.",
+  "cardSummary": "Planned low-priced offer that naturally leads into the flagship portfolio kit.",
+  "statusNote": "Planned product. Intended as the easiest entry point into the storefront.",
+  "checkoutUrl": "",
+  "ctaLabel": "Planned product",
+  "heroAsset": "assets/products/github-profile-readme-kit/card.svg",
+  "cardAsset": "assets/products/github-profile-readme-kit/card.svg",
+  "galleryAssets": ["assets/products/github-profile-readme-kit/card.svg"],
+  "quickFacts": [
+    { "label": "Likely tier", "value": "$12" },
+    { "label": "Buyer", "value": "Developers and job seekers" },
+    { "label": "Primary reuse", "value": "Entry offer CTA and bundle logic" },
+    { "label": "Role", "value": "Cross-sell into flagship" }
+  ],
+  "valuePoints": [
+    { "title": "Create an entry offer", "text": "This planned product gives the storefront a lower-priced first purchase that can lead naturally into bigger products." },
+    { "title": "Improve public proof", "text": "A cleaner GitHub profile helps portfolios and resumes feel more supported." },
+    { "title": "Reduce friction for new buyers", "text": "A compact offer is often easier to buy first than a larger bundle." }
+  ],
+  "includedBlocks": [
+    { "title": "Likely package shape", "items": ["Profile README structure", "Headline guidance", "Section examples", "Quick cleanup checklist"] },
+    { "title": "Likely reuse sections", "items": ["Hero pricing rail", "Value stack", "FAQ section", "Related products"] },
+    { "title": "Likely buyer outcome", "items": ["Cleaner GitHub first impression", "Stronger profile consistency", "Natural path into bigger offers"] }
+  ],
+  "whoFor": ["Job seekers fixing weak public profiles", "Developers who need a quick first purchase", "Buyers likely to upgrade into the flagship kit"],
+  "notFor": ["Teams needing code audit tools", "People who only want automation scripts"],
+  "comparison": {
+    "leftTitle": "Without the kit",
+    "leftItems": ["Profile README stays empty or messy", "GitHub feels disconnected from the portfolio", "The first public impression remains weak"],
+    "rightTitle": "With the kit",
+    "rightItems": ["Profile becomes easier to scan", "Public proof feels more deliberate", "The offer creates a cleaner upgrade path into the flagship product"]
+  },
+  "faq": [
+    { "question": "Why make this an entry offer?", "answer": "Because some buyers need a lower-priced first step before they commit to a larger portfolio product." },
+    { "question": "How does it fit the storefront?", "answer": "It gives the catalog a more complete offer ladder: entry offer, flagship product, and bundle path." }
+  ],
+  "related": ["developer-portfolio-launch-kit", "resume-portfolio-bundle", "career-launch-bundle"],
+  "reusedSections": ["Hero pricing rail", "Value stack", "FAQ section", "Related products", "Bundle cross-sell"]
+}

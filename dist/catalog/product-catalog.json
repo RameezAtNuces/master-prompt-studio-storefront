@@ -1,0 +1,50 @@
+﻿[
+    {
+        "slug":  "agency-starter-site-kit",
+        "name":  "Agency Starter Site Kit",
+        "kind":  "product",
+        "status":  "planned",
+        "priceLabel":  "$39-$49 planned",
+        "tierLabel":  "Higher-ticket offer"
+    },
+    {
+        "slug":  "career-launch-bundle",
+        "name":  "Career Launch Bundle",
+        "kind":  "bundle",
+        "status":  "planned",
+        "priceLabel":  "$49 planned",
+        "tierLabel":  "Bundle offer"
+    },
+    {
+        "slug":  "developer-portfolio-launch-kit",
+        "name":  "Developer Portfolio Launch Kit",
+        "kind":  "product",
+        "status":  "live",
+        "priceLabel":  "$24 launch",
+        "tierLabel":  "Flagship offer"
+    },
+    {
+        "slug":  "freelancer-landing-page-kit",
+        "name":  "Freelancer Landing Page Kit",
+        "kind":  "product",
+        "status":  "planned",
+        "priceLabel":  "$18-$24 planned",
+        "tierLabel":  "Mid-tier offer"
+    },
+    {
+        "slug":  "github-profile-readme-kit",
+        "name":  "GitHub Profile and README Kit",
+        "kind":  "product",
+        "status":  "planned",
+        "priceLabel":  "$12 planned",
+        "tierLabel":  "Entry offer"
+    },
+    {
+        "slug":  "resume-portfolio-bundle",
+        "name":  "Resume + Portfolio Bundle",
+        "kind":  "product",
+        "status":  "planned",
+        "priceLabel":  "$29-$34 planned",
+        "tierLabel":  "Career bundle offer"
+    }
+]

@@ -1,0 +1,53 @@
+﻿{
+  "slug": "resume-portfolio-bundle",
+  "name": "Resume + Portfolio Bundle",
+  "shortName": "Resume + Portfolio Bundle",
+  "kind": "product",
+  "status": "planned",
+  "sortOrder": 30,
+  "isFlagship": false,
+  "tierLabel": "Career bundle offer",
+  "priceLabel": "$29-$34 planned",
+  "secondaryPriceLabel": "For job seekers who need consistency across resume and portfolio",
+  "positioningNote": "A coordinated bundle for buyers who want their resume summary, project framing, and portfolio positioning to work together.",
+  "targetBuyer": "Job seekers and career switchers who need a stronger job-application presentation across both resume and portfolio.",
+  "headline": "Make the resume and portfolio feel like one coherent story, not two disconnected files.",
+  "subheadline": "Planned bundle focused on matching positioning, project framing, and cleaner application-ready presentation.",
+  "cardSummary": "Planned bundle for buyers whose portfolio and resume currently send mixed signals.",
+  "statusNote": "Planned product. The storefront and page structure are ready before the delivery files are assembled.",
+  "checkoutUrl": "",
+  "ctaLabel": "Planned product",
+  "heroAsset": "assets/products/resume-portfolio-bundle/card.svg",
+  "cardAsset": "assets/products/resume-portfolio-bundle/card.svg",
+  "galleryAssets": ["assets/products/resume-portfolio-bundle/card.svg"],
+  "quickFacts": [
+    { "label": "Likely tier", "value": "$29-$34" },
+    { "label": "Buyer", "value": "Job seekers" },
+    { "label": "Primary reuse", "value": "Value stack, FAQ, bundle logic" },
+    { "label": "Scope", "value": "Resume plus portfolio alignment" }
+  ],
+  "valuePoints": [
+    { "title": "Align the narrative", "text": "The bundle would make the resume summary, portfolio headline, and project framing support the same positioning." },
+    { "title": "Improve buyer confidence", "text": "A coordinated application package feels more deliberate and easier to trust." },
+    { "title": "Cross-sell naturally", "text": "This offer connects directly to the flagship portfolio kit and future GitHub profile kit." }
+  ],
+  "includedBlocks": [
+    { "title": "Likely package shape", "items": ["Resume summary guide", "Portfolio copy alignment notes", "Project framing examples", "Application-ready checklist"] },
+    { "title": "Likely reuse sections", "items": ["Hero pricing rail", "Value stack", "Who it is for", "Comparison section"] },
+    { "title": "Likely buyer outcome", "items": ["Stronger application consistency", "Better first impression", "Less repeated rewriting"] }
+  ],
+  "whoFor": ["Job seekers applying repeatedly", "Career switchers reworking their presentation", "Buyers who already know they need both resume and portfolio polish"],
+  "notFor": ["Buyers who only need a site shell", "Teams needing ATS consulting or custom writing services"],
+  "comparison": {
+    "leftTitle": "Without alignment",
+    "leftItems": ["Resume and portfolio tell different stories", "Project framing stays inconsistent", "Application materials feel patched together"],
+    "rightTitle": "With the bundle",
+    "rightItems": ["Summary and portfolio positioning match", "Project proof is easier to reuse", "The application package feels more deliberate"]
+  },
+  "faq": [
+    { "question": "Why bundle resume and portfolio together?", "answer": "Because buyers often rewrite the same positioning three times. A bundle makes the message more consistent and saves editing time." },
+    { "question": "How would this reuse the platform?", "answer": "It would reuse the same product-page system, bundle strategy, and checkout structure already built into the storefront." }
+  ],
+  "related": ["developer-portfolio-launch-kit", "github-profile-readme-kit", "career-launch-bundle"],
+  "reusedSections": ["Hero pricing rail", "Value stack", "Comparison section", "FAQ section", "Related products"]
+}

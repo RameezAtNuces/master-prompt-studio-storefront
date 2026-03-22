@@ -1,0 +1,32 @@
+﻿{
+  "brandName": "Master Prompt Studio",
+  "brandTagline": "Static storefront for premium digital launch kits",
+  "storeHeadline": "Build a calm, credible digital product storefront you can extend without adding paid infrastructure.",
+  "storeSubheadline": "This platform is designed for HTML product kits, launch bundles, and repeatable GitHub Pages releases. One flagship product is live today. The next products are already structured so future launches take less effort.",
+  "featuredProductSlug": "developer-portfolio-launch-kit",
+  "bundleProductSlug": "career-launch-bundle",
+  "checkoutProvider": "Lemon Squeezy",
+  "supportEmail": "",
+  "supportNote": "Add your support email in site/config/storefront.json before publishing checkout links. Until then, the support page explains the product scope and launch workflow clearly.",
+  "footerNote": "No fake proof. No inflated claims. Clear scope, static delivery, and products built to be edited without friction.",
+  "trustPrinciples": [
+    "Static-first delivery keeps the storefront easy to host, edit, and review.",
+    "Products are positioned with clear scope, not exaggerated promises.",
+    "Checkout links are centralized in product data instead of hardcoded across pages.",
+    "Future launches reuse the same product architecture, design system, and QA process."
+  ],
+  "storeFaq": [
+    {
+      "question": "Is this storefront tied to one product only?",
+      "answer": "No. The storefront is built as a reusable platform. Product data, page generation, and packaging scripts are structured so new offers can be added with less manual work."
+    },
+    {
+      "question": "Does this require paid hosting or a backend?",
+      "answer": "No. The storefront remains static and GitHub Pages-ready. Product checkout is intended to route through Lemon Squeezy when links are added to the config."
+    },
+    {
+      "question": "How are future products added?",
+      "answer": "Each product gets its own folder, product.json config, reusable page sections, and optional delivery package. The generation script rebuilds the storefront automatically."
+    }
+  ]
+}

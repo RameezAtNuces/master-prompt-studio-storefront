@@ -1,0 +1,45 @@
+﻿{
+  "slug": "replace-with-slug",
+  "name": "Replace With Product Name",
+  "shortName": "Replace With Short Name",
+  "kind": "product",
+  "status": "planned",
+  "sortOrder": 60,
+  "isFlagship": false,
+  "tierLabel": "Entry, Mid-tier, Flagship, or Bundle",
+  "priceLabel": "$00 planned",
+  "secondaryPriceLabel": "Short pricing context",
+  "positioningNote": "One-sentence positioning note.",
+  "targetBuyer": "Who this product is for.",
+  "headline": "Clear headline.",
+  "subheadline": "Clear subheadline.",
+  "cardSummary": "Short card summary for the storefront grid.",
+  "statusNote": "Explain whether the product is live or planned.",
+  "checkoutUrl": "",
+  "ctaLabel": "Buy on Lemon Squeezy",
+  "heroAsset": "assets/products/replace-with-slug/card.svg",
+  "cardAsset": "assets/products/replace-with-slug/card.svg",
+  "galleryAssets": ["assets/products/replace-with-slug/card.svg"],
+  "quickFacts": [
+    { "label": "Likely tier", "value": "$00" }
+  ],
+  "valuePoints": [
+    { "title": "Value point title", "text": "Value point explanation." }
+  ],
+  "includedBlocks": [
+    { "title": "Included block title", "items": ["Item 1", "Item 2"] }
+  ],
+  "whoFor": ["Buyer fit point"],
+  "notFor": ["Buyer not-fit point"],
+  "comparison": {
+    "leftTitle": "Without the product",
+    "leftItems": ["Pain point"],
+    "rightTitle": "With the product",
+    "rightItems": ["Outcome point"]
+  },
+  "faq": [
+    { "question": "Question", "answer": "Answer" }
+  ],
+  "related": ["developer-portfolio-launch-kit"],
+  "reusedSections": ["Hero pricing rail", "Comparison section", "FAQ section"]
+}

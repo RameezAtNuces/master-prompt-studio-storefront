@@ -1,0 +1,55 @@
+﻿{
+  "slug": "freelancer-landing-page-kit",
+  "name": "Freelancer Landing Page Kit",
+  "shortName": "Freelancer Landing Page Kit",
+  "kind": "product",
+  "status": "planned",
+  "sortOrder": 20,
+  "isFlagship": false,
+  "tierLabel": "Mid-tier offer",
+  "priceLabel": "$18-$24 planned",
+  "secondaryPriceLabel": "For solo freelancers and service providers",
+  "positioningNote": "A clearer personal-service site for freelancers who need stronger first-impression trust and faster outreach readiness.",
+  "targetBuyer": "Freelancers and solo service providers who need a cleaner one-page site that explains the offer fast.",
+  "headline": "Turn freelance services into a page that looks clear, professional, and easier to trust.",
+  "subheadline": "Planned product focused on service positioning, offer structure, CTA clarity, and low-friction static delivery.",
+  "cardSummary": "Likely next product for freelancers who need a stronger personal sales page without a custom build.",
+  "statusNote": "Planned product. Page structure and positioning are ready for launch when the delivery files are added.",
+  "checkoutUrl": "",
+  "ctaLabel": "Planned product",
+  "heroAsset": "assets/products/freelancer-landing-page-kit/card.svg",
+  "cardAsset": "assets/products/freelancer-landing-page-kit/card.svg",
+  "galleryAssets": [
+    "assets/products/freelancer-landing-page-kit/card.svg"
+  ],
+  "quickFacts": [
+    { "label": "Likely tier", "value": "$18-$24" },
+    { "label": "Format", "value": "Static landing page kit" },
+    { "label": "Primary reuse", "value": "Hero, proof, offer, FAQ" },
+    { "label": "Buyer", "value": "Freelancers" }
+  ],
+  "valuePoints": [
+    { "title": "Clarify the service offer", "text": "The page would be optimized to explain what the freelancer does, who it is for, and why it is worth the inquiry." },
+    { "title": "Improve outreach trust", "text": "A cleaner landing page makes cold outreach and referral traffic easier to convert." },
+    { "title": "Reuse the storefront system", "text": "The product would launch from the same templates, scripts, and listing operations as the flagship offer." }
+  ],
+  "includedBlocks": [
+    { "title": "Likely package shape", "items": ["1 high-trust service landing page", "Service copy prompts", "Offer section patterns", "Inquiry CTA guidance"] },
+    { "title": "Likely reuse sections", "items": ["Hero with pricing rail", "Proof strip", "Offer stack", "FAQ and objections"] },
+    { "title": "Likely buyer outcome", "items": ["Cleaner service positioning", "Better inquiry flow", "Static page easy to publish"] }
+  ],
+  "whoFor": ["Freelancers with a vague service page", "Solo consultants who need cleaner positioning", "Buyers who want a static service site"],
+  "notFor": ["Agencies needing a multi-page CMS site", "Teams needing advanced booking workflows"],
+  "comparison": {
+    "leftTitle": "Without the kit",
+    "leftItems": ["Service offer stays vague", "CTA flow remains weak", "Trust depends on ad hoc edits"],
+    "rightTitle": "With the kit",
+    "rightItems": ["Offer is structured faster", "CTA placement is clearer", "Static delivery keeps launch light"]
+  },
+  "faq": [
+    { "question": "Who is this planned product for?", "answer": "Freelancers and solo service providers who need a one-page site that makes their offer easier to understand and easier to trust." },
+    { "question": "Will it reuse the storefront system?", "answer": "Yes. It is planned to reuse the same product-page architecture, packaging flow, and listing operations as the flagship product." }
+  ],
+  "related": ["developer-portfolio-launch-kit", "agency-starter-site-kit", "career-launch-bundle"],
+  "reusedSections": ["Hero with CTA rail", "Offer stack", "Comparison section", "FAQ section", "Related products"]
+}

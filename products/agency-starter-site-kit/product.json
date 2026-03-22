@@ -1,0 +1,53 @@
+﻿{
+  "slug": "agency-starter-site-kit",
+  "name": "Agency Starter Site Kit",
+  "shortName": "Agency Starter Site Kit",
+  "kind": "product",
+  "status": "planned",
+  "sortOrder": 40,
+  "isFlagship": false,
+  "tierLabel": "Higher-ticket offer",
+  "priceLabel": "$39-$49 planned",
+  "secondaryPriceLabel": "For small agencies or studio founders",
+  "positioningNote": "A cleaner static site system for small agencies that need a more premium public-facing presence without custom development overhead.",
+  "targetBuyer": "Small agencies, studios, and service teams that need a sharper website foundation than a generic theme.",
+  "headline": "Give a small agency website a more premium foundation without building everything from zero.",
+  "subheadline": "Planned product focused on agency positioning, service clarity, proof presentation, and static-first delivery.",
+  "cardSummary": "Planned higher-ticket product for agencies that want a calmer, more premium public-facing site.",
+  "statusNote": "Planned product. The storefront already supports its future launch path.",
+  "checkoutUrl": "",
+  "ctaLabel": "Planned product",
+  "heroAsset": "assets/products/agency-starter-site-kit/card.svg",
+  "cardAsset": "assets/products/agency-starter-site-kit/card.svg",
+  "galleryAssets": ["assets/products/agency-starter-site-kit/card.svg"],
+  "quickFacts": [
+    { "label": "Likely tier", "value": "$39-$49" },
+    { "label": "Buyer", "value": "Small agencies" },
+    { "label": "Primary reuse", "value": "Proof, services, CTA, FAQ" },
+    { "label": "Format", "value": "Static agency site kit" }
+  ],
+  "valuePoints": [
+    { "title": "Improve first-impression trust", "text": "A calmer site helps an agency look more deliberate and less template-driven." },
+    { "title": "Clarify service packaging", "text": "The product would help structure services, proof, and inquiry flow so the site converts better." },
+    { "title": "Reuse storefront operations", "text": "The launch would reuse the same pricing, packaging, and QA system as the rest of the catalog." }
+  ],
+  "includedBlocks": [
+    { "title": "Likely package shape", "items": ["Premium agency homepage", "Service section patterns", "Proof and case-study framing", "Inquiry CTA guidance"] },
+    { "title": "Likely reuse sections", "items": ["Hero pricing rail", "Proof strip", "Comparison section", "FAQ section"] },
+    { "title": "Likely buyer outcome", "items": ["Stronger agency credibility", "Cleaner service explanation", "Lower-friction static launch"] }
+  ],
+  "whoFor": ["Small agencies with weak theme-based sites", "Studios wanting a calmer premium presence", "Teams that want static delivery first"],
+  "notFor": ["Agencies needing dynamic CMS workflows", "Teams wanting a fully custom build system"],
+  "comparison": {
+    "leftTitle": "Without the kit",
+    "leftItems": ["The agency site feels generic", "Service packaging stays hard to scan", "Proof is presented inconsistently"],
+    "rightTitle": "With the kit",
+    "rightItems": ["The public site feels more premium", "Services are easier to understand", "Static delivery keeps the launch lighter"]
+  },
+  "faq": [
+    { "question": "Who is this planned product for?", "answer": "Small agencies and studios that need a stronger public-facing site without commissioning a custom build first." },
+    { "question": "Would it use the same storefront system?", "answer": "Yes. It would reuse the existing design system, product config structure, and packaging workflow." }
+  ],
+  "related": ["freelancer-landing-page-kit", "career-launch-bundle", "developer-portfolio-launch-kit"],
+  "reusedSections": ["Hero pricing rail", "Proof and offer stack", "Comparison section", "FAQ section", "Related products"]
+}

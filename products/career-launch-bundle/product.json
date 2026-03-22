@@ -1,0 +1,53 @@
+﻿{
+  "slug": "career-launch-bundle",
+  "name": "Career Launch Bundle",
+  "shortName": "Career Launch Bundle",
+  "kind": "bundle",
+  "status": "planned",
+  "sortOrder": 50,
+  "isFlagship": false,
+  "tierLabel": "Bundle offer",
+  "priceLabel": "$49 planned",
+  "secondaryPriceLabel": "Designed as the best-value career presentation bundle",
+  "positioningNote": "A future bundle that combines the flagship portfolio kit with adjacent career-presentation products into one clearer upgrade path.",
+  "targetBuyer": "Job seekers and career switchers who want the strongest combined presentation across portfolio, resume positioning, and GitHub profile.",
+  "headline": "Bundle the products that help a developer look more prepared across every public touchpoint.",
+  "subheadline": "Planned bundle that combines portfolio presentation, resume alignment, and GitHub profile polish into one upgrade path.",
+  "cardSummary": "Planned bundle designed to increase average order value without complicating delivery.",
+  "statusNote": "Planned bundle. Useful as a cross-sell path once the adjacent products are live.",
+  "checkoutUrl": "",
+  "ctaLabel": "Planned bundle",
+  "heroAsset": "assets/products/career-launch-bundle/card.svg",
+  "cardAsset": "assets/products/career-launch-bundle/card.svg",
+  "galleryAssets": ["assets/products/career-launch-bundle/card.svg"],
+  "quickFacts": [
+    { "label": "Likely tier", "value": "$49" },
+    { "label": "Type", "value": "Bundle" },
+    { "label": "Cross-sell role", "value": "Increase order value" },
+    { "label": "Buyer", "value": "Career-focused developers" }
+  ],
+  "valuePoints": [
+    { "title": "Create a clean value ladder", "text": "The bundle gives the storefront a natural upgrade path beyond the flagship product alone." },
+    { "title": "Increase perceived completeness", "text": "Bundling related products makes the storefront feel more like a system and less like one isolated file." },
+    { "title": "Reduce repeat rewriting", "text": "Bundled products can share positioning, proof, and buyer messaging more efficiently." }
+  ],
+  "includedBlocks": [
+    { "title": "Planned bundle composition", "items": ["Developer Portfolio Launch Kit", "Resume + Portfolio Bundle", "GitHub Profile and README Kit"] },
+    { "title": "Likely reuse sections", "items": ["Bundle value stack", "Comparison section", "FAQ section", "Related products"] },
+    { "title": "Likely buyer outcome", "items": ["Stronger application presentation", "Higher perceived completeness", "Better value than buying separately"] }
+  ],
+  "whoFor": ["Job seekers who want a complete career-presentation stack", "Buyers who already know they need more than one asset", "Customers ready for a higher-value offer"],
+  "notFor": ["Buyers who only want one single template", "People who are not ready to invest in multiple presentation assets"],
+  "comparison": {
+    "leftTitle": "Buying separately",
+    "leftItems": ["More fragmented purchase path", "Less obvious upgrade story", "Harder to frame total value"],
+    "rightTitle": "Using the bundle",
+    "rightItems": ["Cleaner upgrade path", "Higher perceived completeness", "Better cross-sell logic across related offers"]
+  },
+  "faq": [
+    { "question": "Why add a bundle page now if the bundle is planned?", "answer": "Because the storefront should be ready for bundles before the catalog grows. It keeps future launch work lighter." },
+    { "question": "Which products would this bundle reuse?", "answer": "It is planned to combine the flagship portfolio product with resume-alignment and GitHub-profile offers." }
+  ],
+  "related": ["developer-portfolio-launch-kit", "resume-portfolio-bundle", "github-profile-readme-kit"],
+  "reusedSections": ["Hero pricing rail", "Bundle value stack", "Comparison section", "FAQ section", "Related products"]
+}

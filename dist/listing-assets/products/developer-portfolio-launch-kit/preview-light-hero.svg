@@ -1,0 +1,19 @@
+﻿<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="32" fill="#F7F3EC"/>
+  <rect x="78" y="70" width="1444" height="760" rx="30" fill="#FFFDF8" stroke="#DED5C9"/>
+  <text x="132" y="128" fill="#7A705F" font-size="18" letter-spacing="4">LIGHT EDITORIAL TEMPLATE</text>
+  <rect x="132" y="182" width="170" height="14" rx="7" fill="#D9E7E0"/>
+  <rect x="132" y="230" width="684" height="56" rx="28" fill="#182022"/>
+  <rect x="132" y="304" width="560" height="18" rx="9" fill="#CED5D8"/>
+  <rect x="132" y="338" width="520" height="18" rx="9" fill="#CED5D8"/>
+  <rect x="132" y="410" width="216" height="52" rx="26" fill="#1E4F4C"/>
+  <rect x="366" y="410" width="190" height="52" rx="26" fill="#F5F2EB" stroke="#D9D0C5"/>
+  <rect x="1002" y="156" width="400" height="310" rx="30" fill="#FBF9F4" stroke="#D9D0C5"/>
+  <rect x="1038" y="196" width="150" height="14" rx="7" fill="#D9E7E0"/>
+  <rect x="1038" y="236" width="236" height="42" rx="21" fill="#17466A"/>
+  <rect x="1038" y="304" width="286" height="18" rx="9" fill="#CED5D8"/>
+  <rect x="1038" y="338" width="248" height="18" rx="9" fill="#CED5D8"/>
+  <rect x="132" y="536" width="396" height="190" rx="24" fill="#FBF9F4" stroke="#DED5C9"/>
+  <rect x="560" y="536" width="396" height="190" rx="24" fill="#FBF9F4" stroke="#DED5C9"/>
+  <rect x="988" y="536" width="396" height="190" rx="24" fill="#FBF9F4" stroke="#DED5C9"/>
+</svg>

@@ -1,0 +1,9 @@
+﻿<svg width="520" height="144" viewBox="0 0 520 144" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="144" rx="36" fill="#FFFDF8"/>
+  <rect x="18" y="18" width="108" height="108" rx="30" fill="#F2EEE6"/>
+  <path d="M42 94V50C42 45.5817 45.5817 42 50 42H56.5C62.9249 42 68.1336 47.2087 68.1336 53.6336V94" stroke="#1E4F4C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M68.1338 94V54C68.1338 47.3726 73.5064 42 80.1338 42H86C94.8366 42 102 49.1634 102 58V58C102 66.8366 94.8366 74 86 74H68.1338" stroke="#1E4F4C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="97" cy="97" r="7" fill="#B58752"/>
+  <text x="152" y="66" fill="#182022" font-size="36" font-family="Georgia, 'Times New Roman', serif" font-weight="700">Master Prompt</text>
+  <text x="152" y="98" fill="#5F696B" font-size="18" letter-spacing="5">STUDIO</text>
+</svg>

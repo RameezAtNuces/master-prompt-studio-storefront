@@ -1,0 +1,291 @@
+﻿:root {
+  --bg: #101315;
+  --bg-soft: #171c20;
+  --panel: linear-gradient(180deg, rgba(30, 38, 43, 0.9), rgba(18, 22, 25, 0.95));
+  --panel-border: rgba(244, 223, 190, 0.14);
+  --text: #f2ede5;
+  --muted: #b8b4ac;
+  --accent: #d3a76b;
+  --accent-soft: rgba(211, 167, 107, 0.16);
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+  --radius-lg: 32px;
+  --radius-md: 22px;
+  --max-width: 1180px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Aptos", "Segoe UI", "Trebuchet MS", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top right, rgba(211, 167, 107, 0.14), transparent 24rem),
+    radial-gradient(circle at left center, rgba(116, 154, 193, 0.16), transparent 30rem),
+    linear-gradient(180deg, #0d1012 0%, var(--bg) 100%);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 1rem;
+  background: var(--text);
+  color: #111;
+  padding: 0.75rem 1rem;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  z-index: 10;
+}
+
+.site-header,
+.hero,
+.section,
+.site-footer {
+  width: min(calc(100% - 2rem), var(--max-width));
+  margin: 0 auto;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 0;
+}
+
+.brand-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.brand-mark {
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f7d2a7, #7e9dc0);
+  box-shadow: 0 0 30px rgba(211, 167, 107, 0.35);
+}
+
+.brand-name,
+h1,
+h2,
+h3 {
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+
+.brand-name {
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+}
+
+.nav {
+  display: flex;
+  gap: 1.3rem;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.35fr 0.95fr;
+  gap: 1.2rem;
+  padding: 3.2rem 0 1rem;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(8px);
+}
+
+.hero-copy {
+  padding: 3rem;
+  border-radius: var(--radius-lg);
+}
+
+.profile-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.profile-panel,
+.stats-panel,
+.case-card,
+.split-grid article,
+.timeline-card,
+.quote-card,
+.contact-panel {
+  padding: 1.6rem;
+}
+
+.eyebrow,
+.case-tag,
+.timeline-step {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.08;
+}
+
+h1 {
+  font-size: clamp(3rem, 6vw, 5.2rem);
+  max-width: 12ch;
+  margin-top: 0.8rem;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+}
+
+h3 {
+  font-size: 1.35rem;
+}
+
+.lede,
+.panel p,
+.panel li,
+.stat-label,
+.site-footer,
+.nav a {
+  color: var(--muted);
+}
+
+.hero-actions,
+.contact-links {
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  margin-top: 1.8rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.9rem 1.3rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.button.primary {
+  background: linear-gradient(135deg, #ddb785, #c98f49);
+  color: #181311;
+}
+
+.button.secondary {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--panel-border);
+}
+
+.profile-panel ul,
+.split-grid ul {
+  margin: 1rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.stats-panel {
+  display: grid;
+  gap: 1rem;
+}
+
+.stat-value {
+  display: block;
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 2.2rem;
+  color: var(--accent);
+}
+
+.section {
+  padding-top: 5rem;
+}
+
+.section-head {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.8rem;
+}
+
+.case-grid,
+.split-grid,
+.timeline {
+  display: grid;
+  gap: 1rem;
+}
+
+.case-grid,
+.split-grid,
+.timeline {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.contact-section {
+  padding-bottom: 2rem;
+}
+
+.quote-card {
+  margin: 0;
+}
+
+.quote-card footer {
+  margin-top: 1rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.site-footer {
+  padding: 2rem 0 3rem;
+}
+
+@media (max-width: 920px) {
+  .hero,
+  .case-grid,
+  .split-grid,
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  h1 {
+    font-size: 2.6rem;
+  }
+}

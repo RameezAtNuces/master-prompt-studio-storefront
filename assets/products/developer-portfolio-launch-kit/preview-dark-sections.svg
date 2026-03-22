@@ -1,0 +1,17 @@
+﻿<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="32" fill="#101315"/>
+  <rect x="86" y="72" width="1428" height="756" rx="30" fill="#12181A" stroke="#2C3639"/>
+  <text x="138" y="128" fill="#9AA8AC" font-size="18" letter-spacing="4">MODULAR SECTIONS</text>
+  <rect x="138" y="182" width="206" height="14" rx="7" fill="#76878C"/>
+  <rect x="138" y="226" width="470" height="42" rx="21" fill="#F2EDE5"/>
+  <rect x="138" y="314" width="420" height="210" rx="28" fill="#171E20" stroke="#364246"/>
+  <rect x="590" y="314" width="420" height="210" rx="28" fill="#171E20" stroke="#364246"/>
+  <rect x="1042" y="314" width="340" height="210" rx="28" fill="#171E20" stroke="#364246"/>
+  <rect x="138" y="560" width="298" height="194" rx="26" fill="#171E20" stroke="#364246"/>
+  <rect x="468" y="560" width="298" height="194" rx="26" fill="#171E20" stroke="#364246"/>
+  <rect x="798" y="560" width="298" height="194" rx="26" fill="#171E20" stroke="#364246"/>
+  <rect x="1128" y="560" width="254" height="194" rx="26" fill="#171E20" stroke="#364246"/>
+  <rect x="170" y="356" width="118" height="14" rx="7" fill="#D3A76B"/>
+  <rect x="170" y="398" width="218" height="18" rx="9" fill="#66767B"/>
+  <rect x="170" y="430" width="184" height="18" rx="9" fill="#66767B"/>
+</svg>
